@@ -1,0 +1,10 @@
+.project
+.pydevproject
+.vscode
+.settings
+*.pyc
+*.yml
+!/docker-compose*
+.env
+mysql_data
+wp_data
